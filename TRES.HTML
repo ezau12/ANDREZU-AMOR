@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Andrezu <3 💖</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(to right,#ff9a9e,#fad0c4);
+    text-align:center;
+    color:white;
+}
+
+/* Contenedor */
+.contenedor{
+    padding:100px 20px;
+}
+
+/* Título */
+h1{
+    font-size:45px;
+    animation: brillo 2s infinite alternate;
+}
+
+@keyframes brillo{
+    from{ text-shadow:0 0 10px white; }
+    to{ text-shadow:0 0 30px pink; }
+}
+
+/* 💖 CORAZONES 💖 */
+.corazon{
+    position:fixed;
+    bottom:-40px;
+    pointer-events:none;
+    animation: flotar linear forwards;
+}
+
+@keyframes flotar{
+    0%{
+        transform: translateY(0) translateX(0) rotate(0deg);
+        opacity:1;
+    }
+    50%{
+        transform: translateY(-50vh) translateX(30px) rotate(180deg);
+    }
+    100%{
+        transform: translateY(-110vh) translateX(-30px) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* Botones generales */
+button{
+    margin-top:20px;
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    background:white;
+    color:#ff4b7d;
+    font-weight:bold;
+}
+
+/* Botones SI y NO */
+.pregunta{
+    margin-top:30px;
+    position:relative;
+}
+
+.btn-si{
+    background:#ff4b7d;
+    color:white;
+    transition:0.3s;
+}
+
+.btn-si:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px white;
+}
+
+.btn-no{
+    background:white;
+    color:#ff4b7d;
+    position:fixed;
+}
+
+/* Sorpresa */
+#sorpresa{
+    display:none;
+    margin-top:30px;
+    font-size:20px;
+    max-width:700px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+/* San Valentín */
+#sanvalentin{
+    margin-top:60px;
+    padding:25px;
+    background:rgba(255,255,255,0.15);
+    border-radius:20px;
+    max-width:800px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+/* Botones canciones */
+.botones{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>💖 Quieres ser la persona quien me acompañe el resto de mis años?? 💖</h1>
+
+<div class="pregunta">
+    <button class="btn-si" onclick="respuestaSi()">💖 SI 💖</button>
+    <button class="btn-no" id="btnNo" onmouseover="moverNo()">😏 NO 😏</button>
+</div>
+
+<p style="font-size:20px; max-width:700px; margin:auto;">
+ Hoy es un dia muy especial mi amor quiza pasamos muy pco tiempo juntos pero quiero decirte
+        que a pesar de todo nunca te fallaria te ganaste un espacio en mi coarazon que no habra nadie
+        quien pueda reemplazarlo ya que tu te encuentras dentro de mi, sabes lo mucho que te amooo, lo 
+        todo que te dare y todo lo que hare por ti mientres estemos juntos se que no esto no es temporal
+        ambos queremos algo bien y algo muy serio para los dos mi amor 💖
+</p>
+
+<button onclick="mostrarSorpresa()">Haz click diiii amor <3</button>
+
+<div id="sorpresa">
+💌 Eres una persona increíble nunca me faltes te lo pido porfavor.
+        Me haces sentir muchas cosas que despues de tanto tiempo volvi a sentir por alguien no me falles, no sabes como
+        me pongo cuando no te sientes bien conmigo, siento que no soy lo suficiente para ti y me pongo mal, ambos prometimos
+        nunca soltarnos a pesar de lo dificil que sea la circunstancia.
+        Gracias por existir y por iluminar mis días. 💖
+</div>
+
+<div id="sanvalentin">
+
+<h2>🌹 Estas canciones te las dedico este 14 de febrero 🌹</h2>
+
+<p style="font-size:20px; line-height:1.6;">
+Este 14 de febrero quiero decirte que lo que siento por ti es real.
+            No es algo pasajero, es algo que crece cada día. 💘
+
+            Contigo aprendí que el amor se demuestra,
+            se cuida y se valora.
+
+            Gracias por hacer que mi corazón lata más fuerte.💘
+</p>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “Corazón Abierto” 💖
+    </button>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “Princesa Rio Roma” 💖
+    </button>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “Amor Clandestino” 💖
+    </button>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “Tienes la Magia” 💖
+    </button>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “Disfruto” 💖
+    </button>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “Creo en Ti Reik” 💖
+    </button>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “Quedate junto A Mi” 💖
+    </button>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “Me Enamoré Jay Wheeler” 💖
+    </button>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “Idilio Wilie Colón” 💖
+    </button>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “Si Te Vas Que Hare El lobo y la Sociedad Privada” 💖
+    </button>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “Júrame El lobo y la Sociedad Privada” 💖
+    </button>
+
+    <button onclick="mostrarCancion1()">
+        🎶 Escuchar “No una son varias y muchas que te dedicaria mi amor” 💖
+    </button>
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+/* Corazones */
+function crearCorazon(){
+    const corazon=document.createElement("div");
+    corazon.classList.add("corazon");
+
+    const emojis=["💖","💘","💝","💗","💓"];
+    corazon.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+
+    const tamanio=Math.random()*30+20;
+    corazon.style.fontSize=tamanio+"px";
+
+    corazon.style.left=Math.random()*100+"vw";
+    corazon.style.animationDuration=(Math.random()*4+4)+"s";
+
+    document.body.appendChild(corazon);
+
+    setTimeout(()=>{
+        corazon.remove();
+    },8000);
+}
+
+setInterval(crearCorazon,200);
+
+/* Botón SI */
+function respuestaSi(){
+    alert("Sabía que dirías que sí 😍💖 Te amooo!");
+}
+
+/* Botón NO que se mueve */
+function moverNo(){
+    const btn=document.getElementById("btnNo");
+
+    const maxX=window.innerWidth-btn.offsetWidth-20;
+    const maxY=window.innerHeight-btn.offsetHeight-20;
+
+    const randomX=Math.random()*maxX;
+    const randomY=Math.random()*maxY;
+
+    btn.style.left=randomX+"px";
+    btn.style.top=randomY+"px";
+}
+
+/* Mostrar sorpresa */
+function mostrarSorpresa(){
+    document.getElementById("sorpresa").style.display="block";
+}
+
+/* Abrir canciones */
+function abrirCancion(nombre){
+    window.open("https://www.youtube.com/results?search_query="+encodeURIComponent(nombre), "_blank");
+}
+
+</script>
+
+</body>
+</html>
